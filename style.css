@@ -90,6 +90,10 @@ details ul li a {
 }
 
 @media (min-width: 600px) {
+    details[open] ul,
+    details ul {
+        display: flex !important;
+    }
     details {
         display: flex;
         align-items: center;
@@ -101,6 +105,7 @@ details ul li a {
     details ul {
         flex-direction: row;
         padding: 0;
+        display: flex;
     }
 }
 
