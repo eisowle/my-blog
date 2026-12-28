@@ -2,29 +2,60 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Мой блог</title>
+    <title>Мой блог | Главная</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <header>
         <h1>Мой блог</h1>
-        <nav>
-            <a href="index.html">Главная</a> |
-            <a href="about.html">Обо мне</a> |
-            <a href="contacts.html">Контакты</a>
+        <nav aria-label="Основное меню">
+            <ul>
+                <li><a href="index.html" aria-current="page">Главная</a></li>
+                <li><a href="about.html">Обо мне</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
         </nav>
     </header>
+
     <main>
-        <h2>Привет</h2>
-        <p>Это мой блог.</p>
-        
-        <h3>Статьи</h3>
-        <ul>
-            <li><a href="#">Статья 1</a></li>
-            <li><a href="#">Статья 2</a></li>
-        </ul>
+        <section>
+            <h2>Добро пожаловать!</h2>
+            <p>Привет! Меня зовут Никита. Здесь я пишу о том, как учусь делать сайты.</p>
+        </section>
+
+        <section>
+            <h2>Последние статьи</h2>
+            <div class="articles-grid">
+
+                <article>
+                    <h3><a href="#">Что такое HTML</a></h3>
+                    <p><time datetime="2023-11-01">1 ноября 2023</time></p>
+                    <p>HTML — это основа любого сайта. В статье разбираю базовую структуру страницы.</p>
+                    <p><a href="#">Читать далее...</a></p>
+                </article>
+
+                <article>
+                    <h3><a href="#">Зачем нужна семантика</a></h3>
+                    <p><time datetime="2023-10-25">25 октября 2023</time></p>
+                    <p>Семантические теги помогают браузерам и поисковикам понимать структуру сайта.</p>
+                    <p><a href="#">Читать далее...</a></p>
+                </article>
+
+                <article>
+                    <h3><a href="#">Доступность сайтов</a></h3>
+                    <p><time datetime="2023-10-15">15 октября 2023</time></p>
+                    <p>Рассказываю, как сделать сайт удобным для людей с ограниченными возможностями.</p>
+                    <p><a href="#">Читать далее...</a></p>
+                </article>
+
+            </div>
+        </section>
     </main>
+
     <footer>
-        <p>2026</p>
+        <p>&copy; 2026 Мой блог.</p>
     </footer>
+
 </body>
 </html>
