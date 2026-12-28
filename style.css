@@ -1,3 +1,13 @@
+:root {
+    --color-primary: #0066cc;
+    --color-primary-dark: #004c99;
+    --color-text: #333;
+    --color-bg: #f4f4f4;
+    --color-white: #fff;
+    --color-border: #ddd;
+    --radius: 8px;
+    --gap: 15px;
+}
 * {
     box-sizing: border-box;
     margin: 0;
