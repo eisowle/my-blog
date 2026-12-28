@@ -179,3 +179,19 @@ iframe {
     border-radius: var(--radius);
     border: 1px solid var(--main-color);
 }
+
+.checkbox-row {
+    flex-direction: row !important;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkbox-row input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    margin: 0;
+    accent-color: var(--main-color);
+    cursor: pointer;
+    flex-shrink: 0;
+}
